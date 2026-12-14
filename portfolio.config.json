@@ -110,21 +110,21 @@
     },
     {
       "slot": "map",
-      "title": "Night Samurai",
-      "kind": "ASCII game",
-      "headline": "A graveyard at night, drawn in tiny characters.",
-      "desc": "An ASCII-shader samurai game: swaying grass, stone lanterns, a Japanese house, and a dash slash that leaves a glowing red line across the screen.",
+      "title": "Smart Voice Earring",
+      "kind": "Wearable concept",
+      "headline": "An 8mm ear ruby that answers in your ear.",
+      "desc": "A smart jewelry concept: 8mm ear ruby speaker, external lip stud microphone, and a phone voice assistant prototype with wake word, voiceprint and Python code.",
       "role": "Design & build",
       "tags": [
-        "Canvas",
-        "ASCII",
-        "Game"
+        "Python",
+        "Bluetooth",
+        "Wearable"
       ],
       "captions": [
-        "Night",
-        "Slash"
+        "Ear ruby",
+        "Lip mic"
       ],
-      "url": "https://ahmedmaknoun-web.github.io/night-samurai-3d/"
+      "url": "https://github.com/ahmedmaknoun-web/smart-voice-earring"
     }
   ]
 }
